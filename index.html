@@ -226,6 +226,14 @@ button:focus-visible{outline:3px solid #fff}
 #panel button{margin:10px auto 0;width:100%;padding:12px;font-weight:800;background:#28425d;clip-path:var(--frame)}
 #panel #resume,#panel.result #restart{background:var(--water);color:#122138}
 #panel.result #resume,#panel.result #help{display:none}
+/* Shot down: the menu and the battlefield behind it sink into red. */
+#panel.result{background:radial-gradient(ellipse at 50% 0,#7d0d1bfa,transparent 72%),linear-gradient(150deg,#3d0a13fa,#150408fa);border-color:#ff5a52b8;box-shadow:0 0 60px #e0101c80,inset 0 0 44px #ff1c2430}
+#panel.result::backdrop{background:radial-gradient(ellipse,#4a050c85 20%,#1c0106e6)}
+#panel.result svg{color:#ff3b3f;filter:drop-shadow(0 0 9px #ff1f2ab0)}
+#panel.result h1{color:#ff5550;text-shadow:0 2px 1px #2b0005,0 0 20px #ff1f2ac0}
+#panel.result #modeName{color:#ffa59c}
+#panel.result #resumeText{color:#ffe3df}
+#panel.result #restart{background:linear-gradient(#d91b30,#a90c20);color:#fff}
 #failure{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%)}
 @media (max-aspect-ratio:1/1){
  :root{--joy:clamp(112px,31vw,200px);--ctrl:clamp(68px,19.6vw,112px);--bottom:calc(var(--base) + 8.5vh)}
